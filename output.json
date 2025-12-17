@@ -1,0 +1,102 @@
+[
+    {
+        "start": 0.0,
+        "end": 7.4,
+        "text": " Hello, today I will tell you that how to use Jupyter Notebook and JupyterLab by using Anaconda."
+    },
+    {
+        "start": 7.4,
+        "end": 14.200000000000001,
+        "text": " So here on to the screen, I will open this my browser and here you will type Anaconda"
+    },
+    {
+        "start": 14.200000000000001,
+        "end": 21.56,
+        "text": " then you will get www.anaconda.com and you will download according to your system."
+    },
+    {
+        "start": 21.56,
+        "end": 25.560000000000002,
+        "text": " So I have Windows, I will download according to that."
+    },
+    {
+        "start": 25.56,
+        "end": 32.28,
+        "text": " After downloading you will see two things, one is Anaconda Prompt and one is Anaconda"
+    },
+    {
+        "start": 32.28,
+        "end": 33.28,
+        "text": " Navigator."
+    },
+    {
+        "start": 33.28,
+        "end": 44.32,
+        "text": " So Navigator works as UI for Anaconda that will give you notes, that will give you, you"
+    },
+    {
+        "start": 44.32,
+        "end": 50.92,
+        "text": " know, if you made the particular environment package, you can install more packages."
+    },
+    {
+        "start": 50.92,
+        "end": 57.120000000000005,
+        "text": " I will let you know that too, but here what I did is, base is your environment, you can"
+    },
+    {
+        "start": 57.120000000000005,
+        "end": 60.400000000000006,
+        "text": " switch base to any other environment."
+    },
+    {
+        "start": 60.400000000000006,
+        "end": 66.72,
+        "text": " Like I switch here base to book, I got the list by giving the command conda env list."
+    },
+    {
+        "start": 66.72,
+        "end": 74.6,
+        "text": " So conda is something which is the utility which is helpful for installing the packages."
+    },
+    {
+        "start": 74.6,
+        "end": 81.03999999999999,
+        "text": " So right now the active environment is base for me, then I give the correct path and I"
+    },
+    {
+        "start": 81.03999999999999,
+        "end": 84.16,
+        "text": " activate my environment, that's book."
+    },
+    {
+        "start": 84.16,
+        "end": 91.8,
+        "text": " After activation, I have made one folder, I give the command mkdir to make the folder"
+    },
+    {
+        "start": 91.8,
+        "end": 94.44,
+        "text": " and testbook is my folder."
+    },
+    {
+        "start": 94.44,
+        "end": 103.19999999999999,
+        "text": " Inside the testbook, I want to make my file, I want to run my Jupyter Notebook, but before"
+    },
+    {
+        "start": 103.2,
+        "end": 109.36,
+        "text": " that you need to have the command that is conda install Jupyter Notebook."
+    },
+    {
+        "start": 109.36,
+        "end": 113.96000000000001,
+        "text": " You will write that command and after that you will write Jupyter Notebook, like after"
+    },
+    {
+        "start": 113.96000000000001,
+        "end": 119.36,
+        "text": " the installation, then you will be having Jupyter Notebook open this side."
+    }
+]
