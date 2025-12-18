@@ -1,0 +1,124 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 0.0,
+            "end": 9.86,
+            "text": " Hello everyone, so here we are back and yes, first of all we need to set up some things"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 9.86,
+            "end": 17.44,
+            "text": " you know for running your Streamlit successfully because before that you know you can see these"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 17.44,
+            "end": 23.44,
+            "text": " yellow yellow lines over here and we have a set up of requirement files but still the"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 23.44,
+            "end": 25.28,
+            "text": " installation is not done."
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 25.28,
+            "end": 28.44,
+            "text": " So I'll let you know how to do the installation."
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 28.44,
+            "end": 35.08,
+            "text": " For this part what you can do you need to make virtual environment actually so for making"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 35.08,
+            "end": 44.84,
+            "text": " the virtual environment you will write python-m venv myenv command so I will clear my screen"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 44.84,
+            "end": 55.74,
+            "text": " first of all and I will write this command python-m venv myenv and this will create my"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 55.74,
+            "end": 61.940000000000005,
+            "text": " virtual environment and after making my virtual environment as you can see here I can see"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 61.940000000000005,
+            "end": 67.38,
+            "text": " the file of virtual environment after making my virtual environment I need to activate"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 67.38,
+            "end": 73.82000000000001,
+            "text": " this virtual environment so I will write myenv the virtual environment file name you can"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 73.82000000000001,
+            "end": 82.06,
+            "text": " be right like you can write any file name whatever you have given okay so scripts activate"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 82.26,
+            "end": 89.34,
+            "text": " so this will activate my virtual environment and now you can see that in the path at the"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 89.34,
+            "end": 95.34,
+            "text": " very beginning I can see myenv that means my virtual environment is activated afterwards"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 95.34,
+            "end": 109.5,
+            "text": " I will write pip install-r requirements.txt so this command is actually help me to install"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 109.5,
+            "end": 118.54,
+            "text": " all my requirement files and after this you can easily run your app.py file without any"
+        },
+        {
+            "number": "2",
+            "title": "Streamlit setup",
+            "start": 118.54,
+            "end": 121.42,
+            "text": " error you can try after this only."
+        }
+    ],
+    "text": " Hello everyone, so here we are back and yes, first of all we need to set up some things you know for running your Streamlit successfully because before that you know you can see these yellow yellow lines over here and we have a set up of requirement files but still the installation is not done. So I'll let you know how to do the installation. For this part what you can do you need to make virtual environment actually so for making the virtual environment you will write python-m venv myenv command so I will clear my screen first of all and I will write this command python-m venv myenv and this will create my virtual environment and after making my virtual environment as you can see here I can see the file of virtual environment after making my virtual environment I need to activate this virtual environment so I will write myenv the virtual environment file name you can be right like you can write any file name whatever you have given okay so scripts activate so this will activate my virtual environment and now you can see that in the path at the very beginning I can see myenv that means my virtual environment is activated afterwards I will write pip install-r requirements.txt so this command is actually help me to install all my requirement files and after this you can easily run your app.py file without any error you can try after this only."
+}

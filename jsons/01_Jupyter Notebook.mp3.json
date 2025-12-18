@@ -1,0 +1,145 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 0.0,
+            "end": 7.4,
+            "text": " Hello, today I will tell you that how to use Jupyter Notebook and JupyterLab by using Anaconda."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 7.4,
+            "end": 14.200000000000001,
+            "text": " So here on to the screen, I will open this my browser and here you will type Anaconda"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 14.200000000000001,
+            "end": 21.56,
+            "text": " then you will get www.anaconda.com and you will download according to your system."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 21.56,
+            "end": 25.560000000000002,
+            "text": " So I have Windows, I will download according to that."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 25.56,
+            "end": 32.28,
+            "text": " After downloading you will see two things, one is Anaconda Prompt and one is Anaconda"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 32.28,
+            "end": 33.28,
+            "text": " Navigator."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 33.28,
+            "end": 44.32,
+            "text": " So Navigator works as UI for Anaconda that will give you notes, that will give you, you"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 44.32,
+            "end": 50.92,
+            "text": " know, if you made the particular environment package, you can install more packages."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 50.92,
+            "end": 57.120000000000005,
+            "text": " I will let you know that too, but here what I did is, base is your environment, you can"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 57.120000000000005,
+            "end": 60.400000000000006,
+            "text": " switch base to any other environment."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 60.400000000000006,
+            "end": 66.72,
+            "text": " Like I switch here base to book, I got the list by giving the command conda env list."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 66.72,
+            "end": 74.6,
+            "text": " So conda is something which is the utility which is helpful for installing the packages."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 74.6,
+            "end": 81.03999999999999,
+            "text": " So right now the active environment is base for me, then I give the correct path and I"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 81.03999999999999,
+            "end": 84.16,
+            "text": " activate my environment, that's book."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 84.16,
+            "end": 91.8,
+            "text": " After activation, I have made one folder, I give the command mkdir to make the folder"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 91.8,
+            "end": 94.44,
+            "text": " and testbook is my folder."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 94.44,
+            "end": 103.19999999999999,
+            "text": " Inside the testbook, I want to make my file, I want to run my Jupyter Notebook, but before"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 103.2,
+            "end": 109.36,
+            "text": " that you need to have the command that is conda install Jupyter Notebook."
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 109.36,
+            "end": 113.96000000000001,
+            "text": " You will write that command and after that you will write Jupyter Notebook, like after"
+        },
+        {
+            "number": "1",
+            "title": "Jupyter Notebook",
+            "start": 113.96000000000001,
+            "end": 119.36,
+            "text": " the installation, then you will be having Jupyter Notebook open this side."
+        }
+    ],
+    "text": " Hello, today I will tell you that how to use Jupyter Notebook and JupyterLab by using Anaconda. So here on to the screen, I will open this my browser and here you will type Anaconda then you will get www.anaconda.com and you will download according to your system. So I have Windows, I will download according to that. After downloading you will see two things, one is Anaconda Prompt and one is Anaconda Navigator. So Navigator works as UI for Anaconda that will give you notes, that will give you, you know, if you made the particular environment package, you can install more packages. I will let you know that too, but here what I did is, base is your environment, you can switch base to any other environment. Like I switch here base to book, I got the list by giving the command conda env list. So conda is something which is the utility which is helpful for installing the packages. So right now the active environment is base for me, then I give the correct path and I activate my environment, that's book. After activation, I have made one folder, I give the command mkdir to make the folder and testbook is my folder. Inside the testbook, I want to make my file, I want to run my Jupyter Notebook, but before that you need to have the command that is conda install Jupyter Notebook. You will write that command and after that you will write Jupyter Notebook, like after the installation, then you will be having Jupyter Notebook open this side."
+}
