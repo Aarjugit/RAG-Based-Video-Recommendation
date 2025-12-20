@@ -2,6 +2,10 @@ import requests
 import os
 import json
 import pandas as pd
+from sklearn.metrics.pairwise import cosine_similarity
+import numpy as np
+import joblib
+
 def create_embedding(text_list):
     r= requests.post("http://localhost:11434/api/embed", json={
         "model": "bge-m3",
@@ -26,11 +30,11 @@ for json_file in jsons:
         chunk['embedding'] = embeddings[i]
         chunk_id += 1
         my_dicts.append(chunk)
-        print(chunk)
+       
     
-    
-# print(my_dicts)
+
 df = pd.DataFrame.from_records(my_dicts)
-print(df)
-# a= create_embedding(["Cat sat on the mat.","Aarju love to code a lot."])
-# print(a)
+#save this dataframe
+joblib.dump(df, 'embeddings.joblib')
+
+

@@ -1,0 +1,7 @@
+You're looking for information on where and how much content is covered in the Streamlit setup video.
+
+In Video 2, from 28:44 seconds to 35:08 seconds, a brief overview of making a virtual environment is provided. This part focuses on the practical steps to create a virtual environment, including its activation.
+
+If you'd like to learn more about creating and activating a virtual environment in Streamlit, I recommend checking out Video 2. From 61:94 seconds to 67:38 seconds, there's an explanation of what happens after creating a virtual environment is activated, where 'myenv' appears as evidence that the environment has been successfully activated.
+
+Feel free to explore further in Video 2 for more detailed information on Streamlit setup!
